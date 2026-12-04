@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="text-center mb-4"> Seleccione un anio </h1>
+
+<div class="container-seleccion">
+
+    <h2 class="text-center mb-4"> Ciclo Basico </h2>
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='1A' %}">
+        <button type="button" class="boton-seleccion">1°</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='2A' %}">
+        <button type="button" class="boton-seleccion">2°</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='3A' %}">
+        <button type="button" class="boton-seleccion">3°</button>
+    </a>
+</div>
+
+<div class="container-seleccion">
+    <h2 class="text-center mb-4"> Ciclo Orientado </h2>
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='4A' %}">
+        <button type="button" class="boton-seleccion">4°A CS</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='4B' %}">
+        <button type="button" class="boton-seleccion">4 B CN</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='5A' %}">
+        <button type="button" class="boton-seleccion">5°A CS</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='5B' %}">
+        <button type="button" class="boton-seleccion">5°B CN</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='6A' %}">
+        <button type="button" class="boton-seleccion">6°A CS</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='6B' %}">
+        <button type="button" class="boton-seleccion">6°B CN</button>
+    </a>
+</div>
+
+<div class = "botones-AltaMenu">
+    <a href="/">
+        <button type="button" class= "boton-volver" > Volver al menu </button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' %}">
+        <button type="button" class= "boton-alta">Alta de estudiante</button>
+    </a>
+
+</div>
+
+{% endblock %}

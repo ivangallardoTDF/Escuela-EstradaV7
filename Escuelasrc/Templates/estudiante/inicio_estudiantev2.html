@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class = "botones-AltaMenu">
+    <a href="{% url 'estudiante:seleccion_curso' %}">
+        <button type="button" class="boton-volver">Volver atras</button>        
+    </a>
+
+</div>
+
+<div class="container">
+    <!-- El view.kwargs.curso es para mostrar el nombre del curso, ya que
+    si no tengo que crear 12 paginas diferentes, de esta forma una sola web y le paso
+    la variable desde la view 
+    -->
+
+    <h1 class="text-center mb-4">Estudiantes de {{ view.kwargs.curso }} </h1>
+
+    <div class="row bg-secondary text-white p-2 fw-bold">
+        <div class="col">Nombres</div>
+        <div class="col">Apellidos</div>
+    </div>
+
+    {% for estudiante in estudiantes %}
+
+        <div class="row border p-2">
+            <div class="col">{{ estudiante.nombre }}</div>
+            <div class="col">{{ estudiante.apellido }}</div>
+        
+            <div class="botones-BM">
+                <a href="{% url 'estudiante:boletin' estudiante.id %}">
+                    <button type="button" class="ver_boletin" style= "background: #2563EB;
+                    color: white;">Ver boletín</button>
+                </a>
+
+                <a href="{% url 'estudiante:editar_estudiante' estudiante.id %}">
+                    <button type="button" class="boton-modificar">Modificar estudiante</button>
+                </a>
+
+                <a href="{% url 'estudiante:borrar_estudiante' estudiante.id %}">
+                    <button type="button" class="boton-borrar">Borrar estudiante</button>
+                </a>
+            </div>
+        </div>
+    
+    {% empty %}
+    <div class="alert alert-warning mt-3">
+        No hay estudiantes registrados.
+    </div>
+    {% endfor %}
+
+</div>
+
+{% endblock %}
+
+ 

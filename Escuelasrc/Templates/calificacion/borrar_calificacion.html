@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Eliminar nota</h1>
+    <p> <strong> ¿Estás seguro de eliminar la nota? </strong> </p>
+
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Sí, eliminar</button>
+       <a href="{% url 'calificacion:inicio_calificacion' %}" class="btn btn-secondary">Cancelar</a>
+    </form>
+
+    <a href= "{% url 'calificacion:inicio_calificacion' %}" class="btn btn-success">Volver atras</a>
+{% endblock %}

@@ -1,0 +1,118 @@
+/* Esto es para distribuir los botones dentro del div de borrar y modificar*/
+.botones-BM {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Aca le doy un aspecto mas bonito a los botones */
+.ver_boletin, 
+.boton-modificar, 
+.boton-borrar {
+    border-radius: 8px;       
+    padding: 6px 14px;        
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+/* Aca le doy los colores a los botones de modificar y borrar*/
+.boton-modificar {
+    background: #F59E0B;
+    color: white;
+}
+
+.boton-borrar {
+    background: #DC2626;
+    color: white;
+}
+
+/* Aspecto del boton de alta */
+.boton-alta {
+  background-color: #13b54e;
+  color: white;
+  border: 2px solid #000000;
+  border-radius: 8px;
+}
+
+/* Botones de seleccion de curso*/
+.boton-seleccion {
+  background: #2563EB;
+  border-radius: 10px;
+  border: 1px solid #1D4ED8;
+  color: white;
+  font-weight: bold;
+  width: 80px;
+  height: 40px;
+}
+
+/* Aca estoy ordenando los botones de seleccion de curso */
+.container-seleccion {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  justify-content: center;
+}
+
+/* Esto es para configurar los botones de seleccion de curso*/
+.botones-AltaMenu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* Para hacer la table del boletin mas bonita visualmente*/
+table {
+  border-collapse: collapse;
+  border: 2px solid #000000;
+}
+
+td,
+th {
+  border: 1px solid #000;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #02c92ada;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+td {
+  text-align: center;
+  border-bottom: 2px solid #111;
+  color: #333;
+  font-size: 18px;
+}
+/* fin de la tabla*/
+
+.boton-volver{
+    background: #EFF6FF;
+    color: #000000;
+    border: 1px solid #BFDBFE;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.boton-volver:hover{
+    background: #F3F4F6;
+    border-color: #9CA3AF;
+}
+
+/* Aca estoy acomodando el footer */
+footer{
+    background: transparent;
+    border-top: 1px solid #E5E7EB;
+    padding: 15px 0;
+    color: #6B7280;
+}

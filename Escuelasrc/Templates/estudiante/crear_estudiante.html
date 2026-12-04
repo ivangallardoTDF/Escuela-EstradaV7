@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Crear Estudiante</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary" style = "margin-top: 30px;
+            margin-bottom: 30px;">Dar Alta a estudiante</button>
+    </form>
+
+    <a href="{% url 'estudiante:seleccion_curso' %}" class="btn btn-success" style = "margin-top: 30px;
+            margin-bottom: 30px;">Ir atras</a>
+{% endblock %}

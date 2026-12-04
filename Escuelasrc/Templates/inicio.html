@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %} IJME {% endblock %}
+
+{% block content %}
+    <h1 class="text-center" style="margin-bottom: 50px;">Bienvenido al sitio Web del Instituto Jose Manuel Estrada</h1>
+
+    <div class="d-grid gap-4 col-4 mx-auto">
+        <a href="{% url 'asistencia:inicio_asistencia' %}" class="btn btn-success">Asistencias</a>
+        <a href="{% url 'calificacion:inicio_calificacion' %}" class="btn btn-success">Calificaciones</a>
+        <a href="{% url 'estudiante:seleccion_curso' %}" class="btn btn-success">Estudiantes</a>
+        <a href="{% url 'materia:seleccion_curso' %}" class="btn btn-success">Materias</a>
+    </div>
+{% endblock %}

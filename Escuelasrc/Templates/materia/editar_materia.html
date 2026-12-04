@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Modificar Materia {{ form.instance.materia }}</h1>
+    
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-warning">Guardar Cambios</button>
+    </form>
+
+    <a href= "{% url 'materia:inicio_materia' %}" class="btn btn-success">Volver atras</a>
+{% endblock %}

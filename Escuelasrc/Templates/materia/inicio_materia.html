@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <div class = "botones-AltaMenu">
+
+        <a href="/" class="btn btn-success">Volver al menu</a>
+
+        <a href="{% url 'materia:alta_materia' %}">
+            <button type="button">Alta de materia</button>
+        </a>
+
+    </div>
+
+<div class="container">
+    <h1 class="text-center mb-4">Materias</h1>
+
+    <div class="row bg-secondary text-white p-2 fw-bold">
+        <div class="col">Materia</div>
+        <div class="col">Año</div>
+    </div>
+
+    {% for materia in materias %}
+    <div class="row border p-2">
+        <div class="col">{{ materia.materia }}</div>
+        <div class="col">{{ materia.anio }}</div>
+        
+        <div class = "botones-BM">
+            <a href="{% url 'materia:editar_materia' materia.id %}">
+                <button type="button">Modificar Materia</button>
+            </a>
+
+            <a href="{% url 'materia:borrar_materia' materia.id %}">
+                <button type="button">Borrar materia</button>
+            </a>
+        </div>
+    </div>
+    {% empty %}
+    <div class="alert alert-warning mt-3">
+        No hay materias registradadas.
+    </div>
+    {% endfor %}
+
+</div>
+
+{% endblock %}
+
+ 

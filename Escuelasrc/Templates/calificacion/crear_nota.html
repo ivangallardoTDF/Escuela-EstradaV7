@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Crear Nota</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Guardar</button>
+    </form>
+
+    <a href= "{% url 'calificacion:inicio_calificacion' %}" class="btn btn-success">Volver atras</a>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Modificar estudiante {{ form.instance.nombre }} {{ form.instance.apellido }}</h1>
+    
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-warning" style = "margin-top: 30px;
+            margin-bottom: 30px;">Guardar Cambios</button>
+    </form>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso=estudiante.curso %}" class="btn btn-success" style = "margin-top: 30px;
+            margin-bottom: 30px;">Ir atras</a>
+
+{% endblock %}

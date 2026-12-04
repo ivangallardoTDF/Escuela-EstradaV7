@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <div class = "botones-AltaMenu">
+        <a href="/" class="btn btn-success">Volver al menu</a>
+
+        <a href="{% url 'calificacion:alta_calificacion' %}">
+            <button type="button">Alta de calificacion</button>
+        </a>
+
+    </div>
+
+<div class="container">
+    <h1 class="text-center mb-4">Calificacion</h1>
+
+    <div class="row bg-secondary text-white p-2 fw-bold">
+        <div class="col">Estudiante</div>
+        <div class="col">Materia</div>
+        <div class="col">Nota</div>
+        <div class="col">Fecha</div>
+    </div>
+
+    {% for nota in notas %}
+    <div class="row border p-2">
+        <div class="col">{{ nota.estudiante }}</div>
+        <div class="col">{{ nota.materia }}</div>
+        <div class="col">{{ nota.nota }}</div>
+        <div class="col">{{ nota.fecha }}</div>
+        
+        <div class = "botones-BM">
+            <a href="{% url 'calificacion:editar_calificacion' nota.id %}">
+                <button type="button">Modificar calificacion</button>
+            </a>
+
+            <a href="{% url 'calificacion:borrar_calificacion' nota.id %}">
+                <button type="button">Borrar calificacion</button>
+            </a>
+        </div>
+    </div>
+    {% empty %}
+    <div class="alert alert-warning mt-3">
+        No hay calificacion registradadas.
+    </div>
+    {% endfor %}
+
+</div>
+
+{% endblock %}
+
+ 

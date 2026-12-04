@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <div class = "botones-AltaMenu">
+        <a href="/" class="btn btn-success">Volver al menu</a>
+        
+        <a href="{% url 'asistencia:alta_asistencia' %}">
+            <button type="button">Alta de asistencia</button>
+        </a>
+
+    </div>
+
+<div class="container">
+    <h1 class="text-center mb-4">Asistencia</h1>
+
+    <div class="row bg-secondary text-white p-2 fw-bold">
+        <div class="col">Estudiante</div>
+        <div class="col">Fecha</div>
+        <div class="col">Estado</div>
+    </div>
+
+    {% for asistencia in asistencias %}
+    <div class="row border p-2">
+        <div class="col">{{ asistencia.estudiante }}</div>
+        <div class="col">{{ asistencia.fecha }}</div>
+        <div class="col">{{ asistencia.estado }}</div>
+        
+        <div class = "botones-BM">
+            <a href="{% url 'asistencia:editar_asistencia' asistencia.id %}">
+                <button type="button">Modificar asistencia</button>
+            </a>
+
+            <a href="{% url 'asistencia:borrar_asistencia' asistencia.id %}">
+                <button type="button">Borrar asistencia</button>
+            </a>
+        </div>
+    </div>
+    {% empty %}
+    <div class="alert alert-warning mt-3">
+        No hay asistencias registradadas.
+    </div>
+    {% endfor %}
+
+</div>
+
+{% endblock %}
+
+ 

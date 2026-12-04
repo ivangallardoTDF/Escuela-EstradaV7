@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="text-center mb-4"> Seleccione un curso </h1>
+
+<div class="container-seleccion">
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='1A' %}">
+        <button type="button" class="boton-seleccion">1°A</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='2A' %}">
+        <button type="button" class="boton-seleccion">2°A</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='3A' %}">
+        <button type="button" class="boton-seleccion">3°A</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='4A' %}">
+        <button type="button" class="boton-seleccion">4°A</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='5A' %}">
+        <button type="button" class="boton-seleccion">5°A</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='6A' %}">
+        <button type="button" class="boton-seleccion">6°A</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='1B' %}">
+        <button type="button" class="boton-seleccion">1°B</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='2B' %}">
+        <button type="button" class="boton-seleccion">2°B</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='3B' %}">
+        <button type="button" class="boton-seleccion">3°B</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='4B' %}">
+        <button type="button" class="boton-seleccion">4°B</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='5B' %}">
+        <button type="button" class="boton-seleccion">5°B</button>
+    </a>
+
+    <a href="{% url 'estudiante:inicio_estudiantev2' curso='6B' %}">
+        <button type="button" class="boton-seleccion">6°B</button>
+    </a>
+    
+</div>
+
+<div class = "botones-AltaMenu">
+    <a href="/">
+        <button type="button" class= "boton-volver" > Volver al menu </button>
+    </a>
+
+    <a href="{% url 'estudiante:alta_estudiante' %}">
+        <button type="button" class= "boton-alta">Alta de estudiante</button>
+    </a>
+
+</div>
+
+{% endblock %}
