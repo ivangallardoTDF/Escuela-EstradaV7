@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="text-center mb-4"> Seleccione un año </h1>
+
+<h2 class="text-center mb-4"> Ciclo Basico: </h2>
+
+<div class="d-flex justify-content-center gap-5 my-5">
+
+    <a href="{% url 'materia:inicio_materia' anio='1' %}">
+        <button type="button" class="boton-seleccion">1°</button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' anio='2' %}">
+        <button type="button" class="boton-seleccion">2°</button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' anio='3' %}">
+        <button type="button" class="boton-seleccion">3°</button>
+    </a>
+</div>
+
+<h2 class="text-center mb-4"> Ciclo Orientado: </h2>
+<div class="d-flex justify-content-center gap-5 my-5">
+
+    <a href="{% url 'materia:inicio_materia' anio='4A' %}">
+        <button type="button" class="boton-seleccion">4°A CS</button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' anio='4B' %}">
+        <button type="button" class="boton-seleccion">4 B CN</button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' anio='5A' %}">
+        <button type="button" class="boton-seleccion">5°A CS</button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' anio='5B' %}">
+        <button type="button" class="boton-seleccion">5°B CN</button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' anio='6A' %}">
+        <button type="button" class="boton-seleccion">6°A CS</button>
+    </a>
+
+    <a href="{% url 'materia:inicio_materia' anio='6B' %}">
+        <button type="button" class="boton-seleccion">6°B CN</button>
+    </a>
+</div>
+
+<div class = "botones-AltaMenu">
+    <a href="/">
+        <button type="button" class= "boton-volver" > Volver al menu </button>
+    </a>
+
+    <a href="{% url 'materia:alta_materia' %}">
+        <button type="button" class= "boton-alta">Alta de materia</button>
+    </a>
+
+</div>
+
+{% endblock %}
