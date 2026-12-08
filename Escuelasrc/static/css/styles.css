@@ -49,6 +49,7 @@
 }
 
 /* Aca estoy ordenando los botones de seleccion de curso */
+
 .container-seleccion {
   display: grid;
   grid-template-columns: repeat(6, 1fr);

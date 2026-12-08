@@ -6,8 +6,10 @@
     <form method="post">
         {% csrf_token %}
         {{ form.as_p }}
-        <button type="submit" class="btn btn-warning">Guardar Cambios</button>
+        <button type="submit" class="btn btn-warning" style = "margin-top: 30px;
+            margin-bottom: 30px;">Guardar Cambios</button>
     </form>
 
-    <a href= "{% url 'materia:inicio_materia' %}" class="btn btn-success">Volver atras</a>
+    <a href= "{% url 'materia:inicio_materia' anio=materia.anio_materia %}" class="btn btn-success" style = "margin-top: 30px;
+            margin-bottom: 30px;">Volver atras</a>
 {% endblock %}

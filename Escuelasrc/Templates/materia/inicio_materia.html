@@ -4,11 +4,7 @@
 
     <div class = "botones-AltaMenu">
 
-        <a href="/" class="btn btn-success">Volver al menu</a>
-
-        <a href="{% url 'materia:alta_materia' %}">
-            <button type="button">Alta de materia</button>
-        </a>
+        <a href= "{% url 'materia:seleccion_curso_materia' %}"  class="btn btn-success">Volver atras</a>
 
     </div>
 
@@ -17,21 +13,19 @@
 
     <div class="row bg-secondary text-white p-2 fw-bold">
         <div class="col">Materia</div>
-        <div class="col">Año</div>
     </div>
 
     {% for materia in materias %}
     <div class="row border p-2">
         <div class="col">{{ materia.materia }}</div>
-        <div class="col">{{ materia.anio }}</div>
         
-        <div class = "botones-BM">
+        <div class ="botones-BM">    
             <a href="{% url 'materia:editar_materia' materia.id %}">
-                <button type="button">Modificar Materia</button>
+                <button type="button" class="boton-modificar">Modificar Materia</button>
             </a>
 
             <a href="{% url 'materia:borrar_materia' materia.id %}">
-                <button type="button">Borrar materia</button>
+                <button type="button" class="boton-borrar">Borrar materia</button>
             </a>
         </div>
     </div>
